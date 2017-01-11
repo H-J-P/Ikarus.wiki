@@ -26,8 +26,6 @@ The bitmap size and the contour now define the following controls:
 
 Please use the generic class Button.
 
-### The following classes are no longer supported:
-
 - Label200x100
 - Label200x200
 - Label300x100
@@ -35,8 +33,6 @@ Please use the generic class Button.
 - Label400x400
 
 Please use the generic class Label.
-
-### The following classes are no longer supported:
 
 - LampOnOff100x40
 - LampOnOff200x80
