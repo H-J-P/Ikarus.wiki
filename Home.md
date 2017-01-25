@@ -13,11 +13,11 @@ The bitmap size and the contour now define the following controls:
 - ButtonPanelOffOn
 - ButtonWithRelease
 - ButtonWithRepeat
-- Switch_OFFOn
+- SwitchOff_On
 - SwitchOffOn
 - SwitchPanelOffOn
-- Switch_On_OFFON
-- Switch_OnOFFOn
+- SwitchOn_OffOn
+- SwitchOn_Off_On
 - SwitchOnOffOn
 - LampOnOff
 - Label
