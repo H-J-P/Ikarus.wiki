@@ -1,5 +1,8 @@
 # Welcome to the Ikarus wiki!
 
+## Update 0.9945
+- Kneeboard, for bmpmaps (png/jpg - files)
+- Zoom in out, rotate clockwise and anti clockwise, move the bmap up, down, left and right.
 
 ## Update 0.9940
 
